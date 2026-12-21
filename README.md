@@ -2,7 +2,8 @@
 
 Pantry Planner is a full-stack web app that turns a photo of your pantry into a 7-day dinner plan. You upload a picture, the app uses Claude's vision API to identify the ingredients, and then it builds a week of dinners around what you already have.
 
-<!-- Add a screenshot of the app here, for example: ![Pantry Planner screenshot](screenshot.png) -->
+![Scanned ingredients](screenshot-ingredients.png)
+![Generated weekly plan](screenshot-plan.png)
 
 ## Features
 
